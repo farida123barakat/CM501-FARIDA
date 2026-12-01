@@ -58,6 +58,7 @@
                 <th scope="col">Used for</th>
                 <th scope="col">Contrast light</th>
                 <th scope="col">Contrast dark</th>
+                <th scope="col">≥ 4.5 : 1 (text) / 3 : 1 (large, UI)?</th>
               </tr>
             </thead>
             <tbody>
@@ -66,48 +67,56 @@
                 <td><code>#1f2a2a</code></td><td><code>#f3ead8</code></td>
                 <td>body text</td>
                 <td>13.1 : 1 on bg</td><td>15.5 : 1 on bg</td>
+                <td>✓ pass</td>
               </tr>
               <tr>
                 <th scope="row"><span class="swatch" style="background: var(--color-bg);"></span><code>--color-bg</code></th>
                 <td><code>#f4f1e6</code></td><td><code>#14121f</code></td>
                 <td>page background</td>
                 <td>–</td><td>–</td>
+                <td>–</td>
               </tr>
               <tr>
                 <th scope="row"><span class="swatch" style="background: var(--color-surface);"></span><code>--color-surface</code></th>
                 <td><code>#fffdf7</code></td><td><code>#221f33</code></td>
                 <td>cards, footer</td>
                 <td>text 14.5 : 1</td><td>text 13.4 : 1</td>
+                <td>✓ pass</td>
               </tr>
               <tr>
                 <th scope="row"><span class="swatch" style="background: var(--color-brand);"></span><code>--color-brand</code></th>
                 <td><code>#1f5f7a</code></td><td><code>#e0b04c</code></td>
                 <td>main button, links, current menu item, focus ring</td>
                 <td>6.2 : 1 on bg</td><td>9.2 : 1 on bg</td>
+                <td>✓ pass</td>
               </tr>
               <tr>
                 <th scope="row"><span class="swatch" style="background: var(--color-on-brand);"></span><code>--color-on-brand</code></th>
                 <td><code>#ffffff</code></td><td><code>#14121f</code></td>
                 <td>text on brand</td>
                 <td>7.1 : 1 on brand</td><td>9.2 : 1 on brand</td>
+                <td>✓ pass</td>
               </tr>
               <tr>
                 <th scope="row"><span class="swatch" style="background: var(--color-accent);"></span><code>--color-accent</code></th>
                 <td><code>#8a5d17</code></td><td><code>#e08a5f</code></td>
                 <td>eyebrows, Arabic dish names</td>
                 <td>5.1 on bg · 5.6 on surface</td><td>7.0 on bg · 6.1 on surface</td>
+                <td>✓ pass</td>
               </tr>
               <tr>
                 <th scope="row"><span class="swatch" style="background: var(--color-on-photo);"></span><code>--color-on-photo</code></th>
                 <td colspan="2"><code>#f3ead8</code> (same in both)</td>
                 <td>text on the hero photo</td>
                 <td colspan="2">8.4 : 1 on the dark layer, even over a white part of the photo</td>
+                <td>✓ pass</td>
               </tr>
               <tr>
                 <th scope="row"><span class="swatch" style="background: var(--color-highlight);"></span><code>--color-highlight</code></th>
                 <td colspan="2"><code>#e0b04c</code> (same in both)</td>
                 <td>gold button and eyebrow on the photo</td>
                 <td colspan="2">5.0 : 1 on the dark layer · button text 9.2 : 1</td>
+                <td>✓ pass</td>
               </tr>
             </tbody>
           </table>
