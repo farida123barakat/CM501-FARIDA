@@ -41,4 +41,4 @@ The layout is mobile first with Grid for the page and Flexbox inside components,
 Headings are fluid with `clamp()`, and paragraphs stop at about 65 characters per line.
 On the hero photo, text sits on a dark layer so it stays readable (at least 8 : 1), while the top of the photo stays visible.
 I tested both pages at 320, 768, 1280 and 1920 px and at 400 % zoom with no horizontal scrolling, in light and dark mode, checked every colour pair with a contrast checker, and ran the axe accessibility checker with 0 problems.
-AI use: I used Claude (AI) to help me shape my ideas, understand my own vision for the site and add features to it.
+AI use: I used Claude (AI) to help me write this README, pick the colours, check whether I was missing anything and solve problems along the way.
