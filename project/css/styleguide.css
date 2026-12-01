@@ -1,11 +1,8 @@
-/* Style guide page only. Uses the same tokens as the site. */
-
-/* Show hover and focus without a mouse (style guide only) */
 .btn.is-hover {
-  text-decoration: underline;      /* same as .btn:hover */
+  text-decoration: underline;
 }
 .nav__link.is-hover {
-  background: var(--color-surface); /* same as .nav__link:hover */
+  background: var(--color-surface);
 }
 .is-focus {
   outline: var(--focus-ring) solid var(--color-brand);
@@ -15,9 +12,8 @@
   text-decoration: underline;
 }
 
-/* Tables */
 .table-wrap {
-  overflow-x: auto;   /* a wide table scrolls inside its box, never the page */
+  overflow-x: auto;
 }
 .sg-table {
   width: 100%;
@@ -41,7 +37,6 @@
   vertical-align: middle;
 }
 
-/* Type scale samples: look like headings, but are paragraphs */
 .type-list {
   display: grid;
   gap: var(--space-2);
@@ -62,7 +57,6 @@
 .sample-h3 { font-size: var(--font-size-h3); margin: 0; }
 .sample-small { font-size: var(--font-size-small); }
 
-/* Spacing bars */
 .space-list {
   display: grid;
   gap: var(--space-3);
@@ -79,7 +73,6 @@
   background: var(--color-brand);
 }
 
-/* Component demo areas */
 .demo {
   display: flex;
   flex-wrap: wrap;
@@ -96,7 +89,6 @@
   width: min(100%, 18rem);
 }
 
-/* Light and dark side by side */
 .theme-grid {
   display: grid;
   gap: var(--space-4);
