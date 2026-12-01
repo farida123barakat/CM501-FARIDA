@@ -31,23 +31,24 @@
   </header>
 
   <main id="main">
+    <div class="container sg">
+      <h1>Style guide: Discover Egypt</h1>
+      <p>Discover Egypt is for first-time visitors who feel a little unsure about travelling to Egypt, and it should feel calm, warm and trustworthy, like the Nile by day and a lantern-lit bazaar by night.</p>
+      <p>All values come from <code>css/tokens.css</code> and are used everywhere on the site.</p>
 
-    <section class="section" aria-labelledby="sg-title">
-      <div class="container section__head">
-        <p class="eyebrow">Design system</p>
-        <h1 id="sg-title">Discover Egypt style guide</h1>
-        <p>Discover Egypt is for first-time visitors who feel a little unsure about travelling to Egypt, and it should feel calm, warm and trustworthy, like the Nile by day and a lantern-lit bazaar by night.</p>
-        <p>All values come from <code>css/tokens.css</code>. Every colour has a light and a dark value, picked with <code>light-dark()</code>.</p>
-      </div>
-    </section>
-
-    <section class="section section--alt" aria-labelledby="colour-title">
-      <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">1 · Colour</p>
-          <h2 id="colour-title">Colour tokens</h2>
-          <p>Light theme: Nile and papyrus. Dark theme: Night bazaar. WCAG 2.2 needs at least 4.5 : 1 for text and 3 : 1 for large text and UI parts.</p>
-        </div>
+      <section class="sg-section" aria-labelledby="colours">
+        <h2 id="colours">Colours</h2>
+        <p>Light theme: Nile and papyrus. Dark theme: Night bazaar. Each token holds both values with <code>light-dark()</code>. Contrast checked with the WCAG formula.</p>
+        <ul class="swatches">
+        <li class="swatch"><div style="background: var(--color-text);"></div><p><code>--color-text</code><br>#1f2a2a / #f3ead8 · contrast on bg: 13.1 : 1 (light) · 15.5 : 1 (dark)</p></li>
+        <li class="swatch"><div style="background: var(--color-bg);"></div><p><code>--color-bg</code><br>#f4f1e6 / #14121f · page background</p></li>
+        <li class="swatch"><div style="background: var(--color-surface);"></div><p><code>--color-surface</code><br>#fffdf7 / #221f33 · text on surface: 14.5 : 1 · 13.4 : 1</p></li>
+        <li class="swatch"><div style="background: var(--color-brand);"></div><p><code>--color-brand</code><br>#1f5f7a / #e0b04c · with on-brand: 7.1 : 1 · 9.2 : 1</p></li>
+        <li class="swatch"><div style="background: var(--color-on-brand);"></div><p><code>--color-on-brand</code><br>#ffffff / #14121f · text on --color-brand</p></li>
+        <li class="swatch"><div style="background: var(--color-accent);"></div><p><code>--color-accent</code><br>#8a5d17 / #e08a5f · contrast on bg: 5.1 : 1 · 7.0 : 1</p></li>
+        <li class="swatch"><div style="background: var(--color-on-photo);"></div><p><code>--color-on-photo</code><br>#f3ead8 · on the dark photo layer: 8.4 : 1</p></li>
+        <li class="swatch"><div style="background: var(--color-highlight);"></div><p><code>--color-highlight</code><br>#e0b04c · on the dark photo layer: 5.0 : 1</p></li>
+        </ul>
         <div class="table-wrap">
           <table class="sg-table">
             <thead>
@@ -63,56 +64,56 @@
             </thead>
             <tbody>
               <tr>
-                <th scope="row"><span class="swatch" style="background: var(--color-text);"></span><code>--color-text</code></th>
+                <th scope="row"><code>--color-text</code></th>
                 <td><code>#1f2a2a</code></td><td><code>#f3ead8</code></td>
                 <td>body text</td>
                 <td>13.1 : 1 on bg</td><td>15.5 : 1 on bg</td>
                 <td>✓ pass</td>
               </tr>
               <tr>
-                <th scope="row"><span class="swatch" style="background: var(--color-bg);"></span><code>--color-bg</code></th>
+                <th scope="row"><code>--color-bg</code></th>
                 <td><code>#f4f1e6</code></td><td><code>#14121f</code></td>
                 <td>page background</td>
                 <td>–</td><td>–</td>
                 <td>–</td>
               </tr>
               <tr>
-                <th scope="row"><span class="swatch" style="background: var(--color-surface);"></span><code>--color-surface</code></th>
+                <th scope="row"><code>--color-surface</code></th>
                 <td><code>#fffdf7</code></td><td><code>#221f33</code></td>
                 <td>cards, footer</td>
                 <td>text 14.5 : 1</td><td>text 13.4 : 1</td>
                 <td>✓ pass</td>
               </tr>
               <tr>
-                <th scope="row"><span class="swatch" style="background: var(--color-brand);"></span><code>--color-brand</code></th>
+                <th scope="row"><code>--color-brand</code></th>
                 <td><code>#1f5f7a</code></td><td><code>#e0b04c</code></td>
                 <td>main button, links, current menu item, focus ring</td>
                 <td>6.2 : 1 on bg</td><td>9.2 : 1 on bg</td>
                 <td>✓ pass</td>
               </tr>
               <tr>
-                <th scope="row"><span class="swatch" style="background: var(--color-on-brand);"></span><code>--color-on-brand</code></th>
+                <th scope="row"><code>--color-on-brand</code></th>
                 <td><code>#ffffff</code></td><td><code>#14121f</code></td>
                 <td>text on brand</td>
                 <td>7.1 : 1 on brand</td><td>9.2 : 1 on brand</td>
                 <td>✓ pass</td>
               </tr>
               <tr>
-                <th scope="row"><span class="swatch" style="background: var(--color-accent);"></span><code>--color-accent</code></th>
+                <th scope="row"><code>--color-accent</code></th>
                 <td><code>#8a5d17</code></td><td><code>#e08a5f</code></td>
                 <td>eyebrows, Arabic dish names</td>
                 <td>5.1 on bg · 5.6 on surface</td><td>7.0 on bg · 6.1 on surface</td>
                 <td>✓ pass</td>
               </tr>
               <tr>
-                <th scope="row"><span class="swatch" style="background: var(--color-on-photo);"></span><code>--color-on-photo</code></th>
+                <th scope="row"><code>--color-on-photo</code></th>
                 <td colspan="2"><code>#f3ead8</code> (same in both)</td>
                 <td>text on the hero photo</td>
                 <td colspan="2">8.4 : 1 on the dark layer, even over a white part of the photo</td>
                 <td>✓ pass</td>
               </tr>
               <tr>
-                <th scope="row"><span class="swatch" style="background: var(--color-highlight);"></span><code>--color-highlight</code></th>
+                <th scope="row"><code>--color-highlight</code></th>
                 <td colspan="2"><code>#e0b04c</code> (same in both)</td>
                 <td>gold button and eyebrow on the photo</td>
                 <td colspan="2">5.0 : 1 on the dark layer · button text 9.2 : 1</td>
@@ -121,77 +122,45 @@
             </tbody>
           </table>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section" aria-labelledby="type-title">
-      <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">2 · Typography</p>
-          <h2 id="type-title">Fonts and type scale</h2>
-          <p><strong>Playfair Display</strong> for headings: a classic serif with high contrast. It feels like a luxury travel magazine.</p>
-          <p><strong>Source Sans 3</strong> for text: a clear sans-serif made for screens, easy to read at small sizes.</p>
-          <p>Both are stored in <code>fonts/</code> (SIL Open Font License), so no visitor data goes to Google. Headings grow with the screen using <code>clamp()</code>.</p>
-        </div>
-        <div class="type-list">
-          <p class="sg-meta"><code>--font-size-h1</code> · 40 → 80 px</p>
-          <p class="sample-h1">Find your Egypt</p>
-          <p class="sg-meta"><code>--font-size-h2</code> · 30 → 48 px</p>
-          <p class="sample-h2">Top destinations</p>
-          <p class="sg-meta"><code>--font-size-h3</code> · 22 → 28 px</p>
-          <p class="sample-h3">The slow, golden heart of the Nile</p>
-          <p class="sg-meta"><code>--font-size-body</code> · 16 → 18 px</p>
-          <p>Watch the sun set over Aswan from a felucca on the Nile.</p>
-          <p class="sg-meta"><code>--font-size-small</code> · 14 px</p>
-          <p class="sample-small">Upper Egypt · best from October to April</p>
-        </div>
-      </div>
-    </section>
+      <section class="sg-section" aria-labelledby="type">
+        <h2 id="type">Typography</h2>
+        <p>Fonts: <strong>Playfair Display</strong> for headings, a classic serif that feels like a travel magazine, and <strong>Source Sans 3</strong> for body text, clear and easy to read on screens. Both are self-hosted in <code>fonts/</code>, so there are no third-party requests and no visitor data goes to Google.</p>
+        <p class="sample-h1">Heading 1 · <code>--font-size-h1</code></p>
+        <p class="sample-h2">Heading 2 · <code>--font-size-h2</code></p>
+        <p class="sample-h3">Heading 3 · <code>--font-size-h3</code></p>
+        <p>Body text · <code>--font-size-body</code>. Watch the sun set over Aswan from a felucca on the Nile. <a href="discover.html#aswan">A link</a>.</p>
+        <p class="sample-small">Small text · <code>--font-size-small</code></p>
+      </section>
 
-    <section class="section section--alt" aria-labelledby="space-title">
-      <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">3 · Spacing</p>
-          <h2 id="space-title">Spacing scale</h2>
-          <p>7 steps. Only these values are used for margin, padding and gap.</p>
+      <section class="sg-section" aria-labelledby="space">
+        <h2 id="space">Spacing</h2>
+        <div class="spaces">
+          <div style="width: var(--space-1);"></div>
+          <div style="width: var(--space-2);"></div>
+          <div style="width: var(--space-3);"></div>
+          <div style="width: var(--space-4);"></div>
+          <div style="width: var(--space-5);"></div>
+          <div style="width: var(--space-6);"></div>
+          <div style="width: var(--space-7);"></div>
         </div>
-        <div class="space-list">
-          <div class="space-row"><code>--space-1</code><span class="space-bar" style="width: var(--space-1);"></span><span>0.25rem · 4 px</span></div>
-          <div class="space-row"><code>--space-2</code><span class="space-bar" style="width: var(--space-2);"></span><span>0.5rem · 8 px</span></div>
-          <div class="space-row"><code>--space-3</code><span class="space-bar" style="width: var(--space-3);"></span><span>1rem · 16 px</span></div>
-          <div class="space-row"><code>--space-4</code><span class="space-bar" style="width: var(--space-4);"></span><span>1.5rem · 24 px</span></div>
-          <div class="space-row"><code>--space-5</code><span class="space-bar" style="width: var(--space-5);"></span><span>2.5rem · 40 px</span></div>
-          <div class="space-row"><code>--space-6</code><span class="space-bar" style="width: var(--space-6);"></span><span>4rem · 64 px</span></div>
-          <div class="space-row"><code>--space-7</code><span class="space-bar" style="width: var(--space-7);"></span><span>6rem · 96 px</span></div>
-        </div>
-      </div>
-    </section>
+        <p><code>--space-1</code> to <code>--space-7</code> (4, 8, 16, 24, 40, 64 and 96 px). Only these values are used for margins, paddings and gaps.</p>
+      </section>
 
-    <section class="section" aria-labelledby="comp-title">
-      <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">4 · Components</p>
-          <h2 id="comp-title">Components and their states</h2>
-          <p>Hover and focus are shown with helper classes, so you can see them without a mouse. Press <kbd>Tab</kbd> to try the real focus ring.</p>
-        </div>
+      <section class="sg-section" aria-labelledby="components">
+        <h2 id="components">Components</h2>
 
-        <h3>Button</h3>
+        <h3>Buttons</h3>
         <div class="demo">
           <div class="demo__item"><span class="sg-meta">Default</span><button class="btn btn--primary" type="button">Plan your trip</button></div>
           <div class="demo__item"><span class="sg-meta">Hover</span><button class="btn btn--primary is-hover" type="button">Plan your trip</button></div>
-          <div class="demo__item"><span class="sg-meta">:focus-visible</span><button class="btn btn--primary is-focus" type="button">Plan your trip</button></div>
+          <div class="demo__item"><span class="sg-meta">Focus-visible</span><button class="btn btn--primary is-focus" type="button">Plan your trip</button></div>
           <div class="demo__item"><span class="sg-meta">Disabled</span><button class="btn btn--primary" type="button" disabled>Plan your trip</button></div>
         </div>
+        <p>States: hover, <kbd>Tab</kbd> for focus-visible, disabled.</p>
 
-        <h3>Navigation link</h3>
-        <div class="demo">
-          <div class="demo__item"><span class="sg-meta">Default</span><a class="nav__link" href="discover.html">Discover</a></div>
-          <div class="demo__item"><span class="sg-meta">Hover</span><a class="nav__link is-hover" href="discover.html">Discover</a></div>
-          <div class="demo__item"><span class="sg-meta">:focus-visible</span><a class="nav__link is-focus" href="discover.html">Discover</a></div>
-          <div class="demo__item"><span class="sg-meta">Current page</span><a class="nav__link" href="styleguide.html" aria-current="page">Style guide</a></div>
-        </div>
-
-        <h3>Place card</h3>
+        <h3>Card</h3>
         <div class="demo">
           <div class="demo__item demo__card"><span class="sg-meta">Default</span>
             <article class="card">
@@ -212,16 +181,19 @@
             </article>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section class="section section--alt" aria-labelledby="bp-title">
-      <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">5 · Breakpoints</p>
-          <h2 id="bp-title">Breakpoints and why they are there</h2>
-          <p>Mobile first: the base CSS is for 320 px. Breakpoints are in rem, so they also react to zoom. At 400 % zoom the page shows the phone layout.</p>
+        <h3>Navigation</h3>
+        <div class="demo">
+          <div class="demo__item"><span class="sg-meta">Default</span><a class="nav__link" href="discover.html">Discover</a></div>
+          <div class="demo__item"><span class="sg-meta">Hover</span><a class="nav__link is-hover" href="discover.html">Discover</a></div>
+          <div class="demo__item"><span class="sg-meta">Focus-visible</span><a class="nav__link is-focus" href="discover.html">Discover</a></div>
+          <div class="demo__item"><span class="sg-meta">Current page</span><a class="nav__link" href="styleguide.html" aria-current="page">Style guide</a></div>
         </div>
+      </section>
+
+      <section class="sg-section" aria-labelledby="breakpoints">
+        <h2 id="breakpoints">Breakpoints</h2>
+        <p>Mobile first: the base CSS is for 320 px. Breakpoints are in rem, so they also react to zoom; at 400 % zoom the page shows the phone layout.</p>
         <div class="table-wrap">
           <table class="sg-table">
             <thead>
@@ -235,16 +207,11 @@
             </tbody>
           </table>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section" aria-labelledby="theme-title">
-      <div class="container">
-        <div class="section__head">
-          <p class="eyebrow">6 · Theming</p>
-          <h2 id="theme-title">Light and dark theme</h2>
-          <p>The site follows the visitor's system setting. Here both themes are shown side by side with <code>.theme-light</code> and <code>.theme-dark</code>.</p>
-        </div>
+      <section class="sg-section" aria-labelledby="theming">
+        <h2 id="theming">Dark mode</h2>
+        <p>The site follows the visitor's system setting. Both themes side by side, with <code>.theme-light</code> and <code>.theme-dark</code>:</p>
         <div class="theme-grid">
           <div class="theme-panel theme-light">
             <p class="eyebrow">Light · Nile and papyrus</p>
@@ -259,8 +226,8 @@
             <p><button class="btn btn--primary" type="button">Plan your trip</button></p>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
