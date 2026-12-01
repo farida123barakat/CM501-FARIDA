@@ -1,0 +1,390 @@
+/* Discover Egypt · Styles
+   Mobile first: these rules are for small screens.
+   Bigger screens get extra rules later, in media queries. */
+
+/* ---------- 1. Fonts (stored in our own fonts/ folder) ---------- */
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../fonts/playfair-display-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../fonts/playfair-display-latin-wght-italic.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- 2. Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;      /* header, main, footer */
+  grid-template-columns: minmax(0, 1fr);  /* no overflow from wide images */
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: var(--line-height-tight);
+}
+h1 { font-size: var(--font-size-h1); }
+h2 { font-size: var(--font-size-h2); }
+h3 { font-size: var(--font-size-h3); }
+
+p {
+  margin: 0;
+  max-width: var(--measure);   /* about 65 characters per line */
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--color-brand);
+}
+
+/* One visible focus ring for keyboard users */
+:focus-visible {
+  outline: var(--focus-ring) solid var(--color-brand);
+  outline-offset: var(--focus-ring);
+}
+
+/* ---------- 3. Layout helpers ---------- */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+
+.section {
+  padding-block: var(--space-6);
+}
+
+/* Hidden until a keyboard user presses Tab */
+.skip-link {
+  position: absolute;
+  left: var(--space-3);
+  top: calc(-1 * var(--space-7));
+  padding: var(--space-3);
+  border-radius: var(--radius-small);
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+}
+.skip-link:focus {
+  top: var(--space-3);
+}
+
+/* ---------- 4. Header and menu ---------- */
+.site-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  padding-block: var(--space-3);
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: var(--font-size-h3);
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  text-decoration: none;
+}
+.nav__link:hover {
+  background: var(--color-surface);
+}
+.nav__link[aria-current="page"] {
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+}
+
+/* ---------- 5. Hero ---------- */
+/* Photo and text share one grid cell, on top of each other */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 80vh;
+}
+.hero > * {
+  grid-area: 1 / 1;
+}
+.hero__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero__content {
+  align-self: end;              /* only as tall as the text, so the photo shows */
+  padding-block: var(--space-7) var(--space-6);
+  background: linear-gradient(to top, var(--color-scrim) 70%, transparent);
+  color: var(--color-on-photo);
+}
+.hero__inner {
+  display: grid;
+  gap: var(--space-4);
+}
+.hero h1 {
+  color: var(--color-on-photo);
+}
+.hero .eyebrow {
+  color: var(--color-highlight);
+}
+.hero__lead {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--font-size-h3);
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* ---------- 6. Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  padding: var(--space-2) var(--space-4);
+  border: var(--border-thick) solid transparent;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn--primary {
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+}
+.btn--gold {
+  background: var(--color-highlight);
+  color: var(--color-on-highlight);
+}
+.btn--outline {
+  border-color: var(--color-on-photo);
+  color: var(--color-on-photo);
+}
+.btn:hover {
+  text-decoration: underline;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ---------- 7. Section heads ---------- */
+.section__head {
+  display: grid;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+.eyebrow {
+  font-size: var(--font-size-small);
+  font-weight: 700;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+/* ---------- 8. Place cards ---------- */
+.card-grid,
+.dish-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);   /* 1 column on phones */
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.card {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+.card__photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;      /* every photo gets the same shape */
+  object-fit: cover;        /* crop instead of squash */
+}
+.card__body {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+.card__link {
+  color: inherit;
+  text-decoration: none;
+}
+.card__link::after {        /* the whole card becomes clickable */
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.card:hover .card__link {
+  text-decoration: underline;
+}
+.card:focus-within {        /* keyboard focus shows on the whole card */
+  outline: var(--focus-ring) solid var(--color-brand);
+  outline-offset: var(--focus-ring);
+}
+
+/* ---------- 9. Dish cards (container query) ---------- */
+.dish-grid > li {
+  container-type: inline-size;   /* each card can measure its own width */
+}
+.dish {
+  display: grid;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+.dish__photo {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.dish__body {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+.dish__arabic {
+  font-size: var(--font-size-h3);
+  color: var(--color-accent);
+}
+/* When the card itself is at least 30rem wide: photo left, text right */
+@container (min-width: 30rem) {
+  .dish {
+    grid-template-columns: 2fr 3fr;
+  }
+}
+
+/* ---------- 10. Intro ---------- */
+.section--alt {
+  background: var(--color-surface);
+}
+.intro {
+  display: grid;
+  gap: var(--space-4);
+}
+.intro__quote {
+  font-family: var(--font-display);
+  font-size: var(--font-size-h3);
+}
+.lead {
+  font-size: var(--font-size-body);
+}
+
+/* ---------- 11. Footer ---------- */
+.site-footer {
+  padding-block: var(--space-6);
+  background: var(--color-surface);
+  font-size: var(--font-size-small);
+}
+.site-footer__grid {
+  display: grid;
+  gap: var(--space-5);
+}
+.site-footer h2 {
+  font-size: var(--font-size-h3);
+  margin-bottom: var(--space-3);
+}
+.site-footer ul {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* =========================================================
+   BREAKPOINT 1 · 40rem (640 px)
+   Each card is at least about 18rem wide here, so 2 fit side by side.
+   ========================================================= */
+@media (min-width: 40rem) {
+  .container {
+    padding-inline: var(--space-5);
+  }
+  .card-grid,
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================================
+   BREAKPOINT 2 · 64rem (1024 px)
+   Laptop width: 3 cards fit, and the intro gets 2 columns.
+   ========================================================= */
+@media (min-width: 64rem) {
+  .section {
+    padding-block: var(--space-7);
+  }
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .dish-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .intro {
+    grid-template-columns: 1fr 2fr;
+    gap: var(--space-6);
+  }
+  .site-footer__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
